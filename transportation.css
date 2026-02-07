@@ -1,0 +1,637 @@
+/* ============================================
+   TRANSPORTATION SECTION - PREMIUM DESIGN
+   ============================================ */
+
+.transportation-section {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #fafafa 0%, #fff 50%, #f5f5f5 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.transportation-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, var(--accent-peacock) 50%, transparent 100%);
+    opacity: 0.3;
+}
+
+.transportation-section .section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.transportation-section .section-subtitle {
+    font-family: var(--font-elegant);
+    font-size: 1.1rem;
+    color: var(--accent-peacock);
+    margin: 15px 0 0 0;
+    font-style: italic;
+    opacity: 0.9;
+    text-align: center;
+}
+
+/* Transport Container */
+.transport-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 40px;
+    padding: 0 20px;
+}
+
+/* Transport Card */
+.transport-card {
+    background: white;
+    border-radius: 24px;
+    padding: 0;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid transparent;
+    position: relative;
+}
+
+.transport-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--accent-peacock), #00a8cc);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.transport-card:hover::before {
+    opacity: 1;
+}
+
+.transport-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 60px rgba(0, 107, 125, 0.15);
+    border-color: rgba(0, 107, 125, 0.1);
+}
+
+/* Featured Card */
+.transport-card.featured {
+    border-color: rgba(212, 165, 116, 0.2);
+}
+
+.transport-card.featured::before {
+    background: linear-gradient(90deg, var(--accent-gold), #d4a574);
+}
+
+.transport-card.featured:hover {
+    box-shadow: 0 20px 60px rgba(212, 165, 116, 0.2);
+    border-color: rgba(212, 165, 116, 0.3);
+}
+
+/* Transport Header */
+.transport-header {
+    background: linear-gradient(135deg, var(--accent-peacock) 0%, #008da5 100%);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.transport-card.featured .transport-header {
+    background: linear-gradient(135deg, var(--accent-gold) 0%, #d4a574 100%);
+    /* Exact same as Bus 1 - only background color different */
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.transport-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+}
+
+/* Hide transport icon */
+.transport-icon {
+    display: none;
+}
+
+.transport-card.featured .transport-icon {
+    display: none;
+}
+
+.transport-icon svg {
+    width: 32px;
+    height: 32px;
+    color: white;
+}
+
+.transport-badge {
+    background: rgba(255, 255, 255, 0.25);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Ensure featured card badge has same size */
+.transport-card.featured .transport-badge {
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* Transport Body */
+.transport-body {
+    padding: 35px 30px;
+}
+
+.transport-title {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    color: var(--black);
+    margin: 0 0 20px 0;
+    font-weight: 700;
+}
+
+.transport-date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--accent-peacock);
+    font-size: 1rem;
+    margin-bottom: 30px;
+    padding: 12px 16px;
+    background: rgba(0, 107, 125, 0.05);
+    border-radius: 12px;
+    border-left: 3px solid var(--accent-peacock);
+}
+
+.transport-card.featured .transport-date {
+    color: var(--accent-gold);
+    background: rgba(212, 165, 116, 0.05);
+    border-left-color: var(--accent-gold);
+}
+
+.transport-date svg {
+    flex-shrink: 0;
+}
+
+/* Transport Route */
+.transport-route {
+    margin: 30px 0;
+    padding: 25px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.route-point {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.route-dot {
+    width: 16px;
+    height: 16px;
+    background: linear-gradient(135deg, var(--accent-peacock), #00a8cc);
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 4px;
+    box-shadow: 0 0 0 4px rgba(0, 107, 125, 0.15);
+    position: relative;
+}
+
+.transport-card.featured .route-dot {
+    background: linear-gradient(135deg, var(--accent-gold), #d4a574);
+    box-shadow: 0 0 0 4px rgba(212, 165, 116, 0.15);
+}
+
+.route-dot::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 6px;
+    height: 6px;
+    background: white;
+    border-radius: 50%;
+}
+
+.route-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.route-label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.route-location {
+    font-size: 1.2rem;
+    color: var(--black);
+    font-weight: 700;
+    font-family: var(--font-display);
+}
+
+.pickup-times {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.pickup-times span {
+    font-size: 1rem;
+    color: var(--black);
+    padding: 8px 12px;
+    background: white;
+    border-radius: 8px;
+    font-weight: 600;
+    border-left: 3px solid var(--accent-gold);
+}
+
+.route-line {
+    width: 2px;
+    height: 30px;
+    background: linear-gradient(180deg, var(--accent-peacock) 0%, transparent 100%);
+    margin-left: 22px;
+    opacity: 0.3;
+}
+
+.transport-card.featured .route-line {
+    background: linear-gradient(180deg, var(--accent-gold) 0%, transparent 100%);
+}
+
+.route-stops {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0, 107, 125, 0.05);
+    border-radius: 12px;
+    margin: 10px 0;
+}
+
+.transport-card.featured .route-stops {
+    background: rgba(212, 165, 116, 0.05);
+}
+
+.route-stops span {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    font-style: italic;
+}
+
+/* Transport Contacts */
+.transport-contacts {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.transport-contacts h4 {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 15px 0;
+    font-weight: 600;
+}
+
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--black);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.contact-item:hover {
+    background: linear-gradient(135deg, var(--accent-peacock) 0%, #008da5 100%);
+    color: white;
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(0, 107, 125, 0.2);
+}
+
+.transport-card.featured .contact-item:hover {
+    background: linear-gradient(135deg, var(--accent-gold) 0%, #d4a574 100%);
+    box-shadow: 0 4px 15px rgba(212, 165, 116, 0.2);
+}
+
+.contact-item svg {
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.contact-item:hover svg {
+    transform: scale(1.1);
+}
+
+.contact-item span {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Transport Note */
+.transport-note {
+    max-width: 800px;
+    margin: 50px auto 0;
+    padding: 20px 25px;
+    background: linear-gradient(135deg, #fff8e1 0%, #fffbf0 100%);
+    border-radius: 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    border-left: 4px solid var(--accent-gold);
+    box-shadow: 0 4px 20px rgba(212, 165, 116, 0.1);
+}
+
+.transport-note svg {
+    flex-shrink: 0;
+    color: var(--accent-gold);
+    margin-top: 2px;
+}
+
+.transport-note p {
+    margin: 0;
+    color: var(--black);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    .transportation-section {
+        padding: 60px 15px;
+    }
+
+    .transport-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 0 10px;
+    }
+
+    .transport-card {
+        border-radius: 20px;
+    }
+
+    .transport-header {
+        padding: 25px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0;
+    }
+
+    /* Ensure featured card header maintains centered badge on tablet */
+    .transport-card.featured .transport-header {
+        padding: 25px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0;
+    }
+
+    /* Hide icon on tablet */
+    .transport-icon {
+        display: none;
+    }
+
+    .transport-card.featured .transport-icon {
+        display: none;
+    }
+
+    .transport-icon svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    .transport-badge {
+        padding: 8px 20px;
+        font-size: 0.95rem;
+    }
+
+    /* Ensure featured card badge has same size on tablet */
+    .transport-card.featured .transport-badge {
+        padding: 8px 20px;
+        font-size: 0.95rem;
+    }
+
+    .transport-body {
+        padding: 25px 20px;
+    }
+
+    .transport-title {
+        font-size: 1.4rem;
+    }
+
+    .transport-date {
+        font-size: 0.9rem;
+        padding: 10px 14px;
+    }
+
+    .transport-route {
+        padding: 20px;
+    }
+
+    .route-location {
+        font-size: 1.1rem;
+    }
+
+    .pickup-times span {
+        font-size: 0.9rem;
+    }
+
+    .contact-item {
+        padding: 12px 16px;
+    }
+
+    .contact-item span {
+        font-size: 0.9rem;
+    }
+
+    .transport-note {
+        padding: 18px 20px;
+        margin-top: 40px;
+    }
+
+    .transport-note p {
+        font-size: 0.875rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .transportation-section {
+        padding: 50px 10px;
+    }
+
+    .transportation-section .section-header {
+        margin-bottom: 40px;
+    }
+
+    .transportation-section .section-subtitle {
+        font-size: 1rem;
+    }
+
+    .transport-container {
+        gap: 25px;
+    }
+
+    .transport-header {
+        padding: 20px 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0;
+        text-align: center;
+    }
+
+    /* Ensure featured card header maintains centered badge on mobile */
+    .transport-card.featured .transport-header {
+        padding: 20px 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0;
+        text-align: center;
+    }
+
+    /* Hide icon on mobile */
+    .transport-icon {
+        display: none;
+    }
+
+    .transport-card.featured .transport-icon {
+        display: none;
+    }
+
+    .transport-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .transport-badge {
+        padding: 8px 18px;
+        font-size: 0.9rem;
+    }
+
+    /* Ensure featured card badge has same size on mobile */
+    .transport-card.featured .transport-badge {
+        padding: 8px 18px;
+        font-size: 0.9rem;
+    }
+
+    .transport-body {
+        padding: 20px 15px;
+    }
+
+    .transport-title {
+        font-size: 1.3rem;
+    }
+
+    .transport-date {
+        font-size: 0.85rem;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .transport-route {
+        padding: 18px;
+    }
+
+    .route-label {
+        font-size: 0.8rem;
+    }
+
+    .route-location {
+        font-size: 1rem;
+    }
+
+    .pickup-times span {
+        font-size: 0.85rem;
+        padding: 7px 10px;
+    }
+
+    .route-stops span {
+        font-size: 0.85rem;
+    }
+
+    .contact-item {
+        padding: 11px 14px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .contact-item span {
+        font-size: 0.85rem;
+    }
+
+    .transport-note {
+        padding: 16px 18px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .transport-note p {
+        font-size: 0.85rem;
+    }
+}
+
+/* Animation Delays for Scroll Effects */
+[data-scroll-delay="200"] {
+    transition-delay: 0.2s;
+}

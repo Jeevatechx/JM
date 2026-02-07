@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeeva ❤️ Malathi | February 20, 2026</title>
+    <meta name="description" content="Join us for the celebration of a lifetime - Jeeva & Malathi">
+
+    <!-- Modern Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Modern CSS -->
+    <link rel="stylesheet" href="styles-modern.css">
+    <link rel="stylesheet" href="events-premium.css">
+    <link rel="stylesheet" href="transportation.css">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="couple-styles.css">
+</head>
+
+<body>
+    <!-- Cursor Follower -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-rings">
+                <div class="ring"></div>
+                <div class="ring"></div>
+                <div class="ring"></div>
+            </div>
+            <h2 class="loading-text">Jeeva & Malathi</h2>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Particles Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="modern-nav" id="modernNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">J</span>
+                <span class="logo-heart">❤️</span>
+                <span class="logo-text">M</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#events" class="nav-link">Events</a>
+                <a href="#menu" class="nav-link">Food Menu</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#rsvp" class="nav-link">RSVP</a>
+            </div>
+            <button class="nav-burger" id="navBurger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#events" class="mobile-link">Events</a>
+            <a href="#menu" class="mobile-link">Food Menu</a>
+            <a href="#gallery" class="mobile-link">Gallery</a>
+            <a href="#rsvp" class="mobile-link">RSVP</a>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-modern">
+        <div class="hero-bg-layers">
+            <div class="bg-layer layer-1"></div>
+            <div class="bg-layer layer-2"></div>
+            <div class="bg-layer layer-3"></div>
+        </div>
+
+        <div class="hero-content-modern">
+            <!-- Save The Date Badge -->
+            <div class="save-date-badge" data-scroll="fade-in">
+                <span class="badge-line"></span>
+                <span class="badge-text">Save The Date</span>
+                <span class="badge-line"></span>
+            </div>
+
+            <!-- Main Names -->
+            <div class="names-container" data-scroll="slide-up">
+                <h1 class="bride-name-modern">Malathi</h1>
+                <div class="heart-icon-modern">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                    </svg>
+                </div>
+                <h1 class="groom-name-modern">Jeeva</h1>
+            </div>
+
+            <!-- Wedding Date -->
+            <div class="wedding-date-modern" data-scroll="fade-in">
+                <div class="date-ornament-left"></div>
+                <div class="date-text">
+                    <span class="date-month">February</span>
+                    <span class="date-day">20</span>
+                    <span class="date-year">2026</span>
+                </div>
+                <div class="date-ornament-right"></div>
+            </div>
+
+            <!-- Countdown Timer -->
+            <div class="countdown-modern" data-scroll="zoom-in">
+                <div class="countdown-item">
+                    <span class="countdown-value" id="daysCount">000</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="hoursCount">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="minutesCount">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="secondsCount">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator" data-scroll="bounce">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <span class="scroll-text">Scroll to explore</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- COUPLE SECTION -->
+    <section id="couple" class="couple-modern">
+        <div class="section-header" data-scroll="fade-in">
+            <span class="section-label">Get To Know</span>
+            <h2 class="section-title">The Happy Couple</h2>
+            <div class="title-underline"></div>
+        </div>
+
+        <div class="couple-grid-modern">
+            <!-- Groom Card -->
+            <div class="couple-card-modern groom-card" data-scroll="slide-right">
+                <div class="card-ornament top-left"></div>
+                <div class="card-ornament bottom-right"></div>
+                <div class="couple-image-wrapper">
+                    <div class="couple-image">
+                        <img src="jeeva-profile.jpg" alt="A. Jeeva" class="profile-photo">
+                    </div>
+                    <div class="image-border"></div>
+                </div>
+                <div class="couple-info">
+                    <p class="couple-fullname">Alagukulaselvan</p>
+                    <h3 class="couple-name">A. Jeeva</h3>
+                    <div class="info-divider"></div>
+                    <p class="couple-bio">He is the grandson of the late Mr. Arumugam and Mrs. Ambu from Eriyodu town,
+                        Vedasandur Taluk, Dindigul district, and also the grandson of the late Mr. Kandasamy and Mrs.
+                        Sellammaal from Tennampatti village, Elaparpatti, Vedasandur Taluk, Dindigul district.</p>
+                    <div class="couple-parents">
+                        <span class="parents-label">A Loving Son of</span>
+                        <span class="parents-names">Mr. Angusamy and Mrs. Nagammaal</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bride Card -->
+            <div class="couple-card-modern bride-card" data-scroll="slide-left">
+                <div class="card-ornament top-left"></div>
+                <div class="card-ornament bottom-right"></div>
+                <div class="couple-image-wrapper">
+                    <div class="couple-image">
+                        <img src="malathi-profile.jpg" alt="V. Malathi" class="profile-photo">
+                    </div>
+                    <div class="image-border"></div>
+                </div>
+                <div class="couple-info">
+                    <p class="couple-fullname">Thiruniraiselvi</p>
+                    <h3 class="couple-name">V. Malathi</h3>
+                    <div class="info-divider"></div>
+                    <p class="couple-bio">She is the granddaughter of the late Mr. Chinnasamy and Mrs. Pappathi from
+                        Coimbatore district, and also the granddaughter of the late Mr. Ramakrishnan and Mrs. Lakshmi
+                        from Palakkad, Kerala.</p>
+                    <div class="couple-parents">
+                        <span class="parents-label">A Loving Daughter of</span>
+                        <span class="parents-names">Mr. Vijayakumar and Mrs. Girija</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PREMIUM EVENTS SECTION WITH TIMELINE -->
+    <section id="events" class="events-premium">
+        <div class="section-header" data-scroll="fade-in">
+            <span class="section-label">Mark Your Calendar</span>
+            <h2 class="section-title">Wedding Events</h2>
+            <div class="title-underline"></div>
+            <p class="section-subtitle">Three unforgettable moments we'd love to share with you</p>
+        </div>
+
+        <!-- Timeline Container -->
+        <div class="timeline-container">
+            <!-- Timeline Line -->
+            <div class="timeline-line"></div>
+
+            <!-- Event 1: Engagement -->
+            <div class="timeline-event" data-scroll="slide-right">
+                <div class="timeline-marker">
+                    <div class="marker-dot"></div>
+                    <div class="marker-ring"></div>
+                </div>
+
+                <div class="event-card-premium engagement-card">
+                    <div class="card-glow"></div>
+
+                    <div class="event-header">
+                        <div class="event-icon-container">
+                            <div class="icon-bg"></div>
+                            <span class="event-emoji">💍</span>
+                        </div>
+                        <div class="event-titles">
+                            <h3 class="event-name">Engagement Ceremony</h3>
+                            <p class="event-tagline">Nichayathartham</p>
+                        </div>
+                    </div>
+
+                    <div class="event-divider"></div>
+
+                    <div class="event-content">
+                        <div class="event-info-row">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                    <path
+                                        d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10z" />
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Date</span>
+                                <span class="info-value">Thursday, February 19, 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="event-info-row">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                    <path
+                                        d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z" />
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Time</span>
+                                <span class="info-value">8:00 PM - 9:00 PM</span>
+                            </div>
+                        </div>
+
+                        <div class="event-info-row">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Venue</span>
+                                <span class="info-value">Mayura Mini Hall AC</span>
+                                <span class="info-address">NGO Colony, Tudiyalur, Coimbatore</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="event-action-btn" onclick="openMap('sangeet')">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                            <path
+                                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                        </svg>
+                        <span>Get Directions</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Event 2: Wedding Ceremony -->
+            <div class="timeline-event featured-timeline-event" data-scroll="slide-left">
+                <div class="timeline-marker featured-marker">
+                    <div class="marker-dot"></div>
+                    <div class="marker-ring"></div>
+                    <div class="marker-pulse"></div>
+                </div>
+
+                <div class="event-card-premium wedding-card">
+                    <div class="card-glow"></div>
+                    <div class="featured-ribbon">
+                        <span>✦ Main Event ✦</span>
+                    </div>
+
+                    <div class="event-header">
+                        <div class="event-icon-container featured-icon">
+                            <div class="icon-bg"></div>
+                            <span class="event-emoji">🕉️</span>
+                        </div>
+                        <div class="event-titles">
+                            <h3 class="event-name">Wedding Ceremony</h3>
+                            <p class="event-tagline">Sacred Union</p>
+                        </div>
+                    </div>
+
+                    <div class="event-divider"></div>
+
+                    <div class="event-content">
+                        <div class="event-info-row">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                    <path
+                                        d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10z" />
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Date</span>
+                                <span class="info-value">Friday, February 20, 2026</span>
+                                <span class="info-meta">Masi 8, Viswavasu Year</span>
+                            </div>
+                        </div>
+
+                        <div class="event-info-row">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                    <path
+                                        d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z" />
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Muhurat Time</span>
+                                <span class="info-value">4:30 AM - 6:00 AM</span>
+                                <span class="info-meta">Brahma Muhurta - Most Auspicious Hour</span>
+                            </div>
+                        </div>
+
+                        <div class="astrological-box">
+                            <div class="astro-icon">🌟</div>
+                            <div class="astro-details">
+                                <span class="astro-label">Astrological Details</span>
+                                <span class="astro-info">Tritiya Tithi • Uttarashada Nakshatra • Siddha Yoga</span>
+                            </div>
+                        </div>
+
+                        <div class="event-info-row">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Temple</span>
+                                <span class="info-value">Arulmiku Sundaravalli Udanurai Sundaralingeswarar Temple</span>
+                                <span class="info-address">Kathirnaickenpalayam, Coimbatore</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="event-action-btn featured-btn" onclick="openMap('wedding')">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                            <path
+                                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                        </svg>
+                        <span>Get Directions</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Event 3: Reception -->
+            <div class="timeline-event" data-scroll="slide-right">
+                <div class="timeline-marker">
+                    <div class="marker-dot"></div>
+                    <div class="marker-ring"></div>
+                </div>
+
+                <div class="event-card-premium reception-card">
+                    <div class="card-glow"></div>
+
+                    <div class="event-header">
+                        <div class="event-icon-container">
+                            <div class="icon-bg"></div>
+                            <span class="event-emoji">🎉</span>
+                        </div>
+                        <div class="event-titles">
+                            <h3 class="event-name">Reception</h3>
+                            <p class="event-tagline">Morning Celebration</p>
+                        </div>
+                    </div>
+
+                    <div class="event-divider"></div>
+
+                    <div class="event-content">
+                        <div class="event-info-row">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                    <path
+                                        d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10z" />
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Date</span>
+                                <span class="info-value">Friday, February 20, 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="event-info-row">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                    <path
+                                        d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z" />
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Time</span>
+                                <span class="info-value">9:00 AM Onwards</span>
+                            </div>
+                        </div>
+
+                        <div class="event-info-row">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <span class="info-label">Venue</span>
+                                <span class="info-value">Mayura Hall</span>
+                                <span class="info-address">NGGO Colony, Tudiyalur, Coimbatore</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="special-message">
+                        <div class="message-decoration">💝</div>
+                        <p>Your presence with family and friends would make our celebration complete</p>
+                    </div>
+
+                    <button class="event-action-btn" onclick="openMap('reception')">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                            <path
+                                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                        </svg>
+                        <span>Get Directions</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                            <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRANSPORTATION SECTION -->
+    <section id="transportation" class="transportation-section">
+        <div class="section-header" data-scroll="fade-in">
+            <span class="section-label">Travel Arrangements</span>
+            <h2 class="section-title">Wedding Transportation</h2>
+            <p class="section-subtitle">Complimentary bus services arranged for your convenience</p>
+            <div class="title-underline"></div>
+        </div>
+
+        <div class="transport-container">
+            <!-- Bus 1 Card -->
+            <div class="transport-card" data-scroll="fade-up">
+                <div class="transport-header">
+                    <div class="transport-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="6" width="18" height="14" rx="2" />
+                            <path d="M3 10h18M9 6v4M15 6v4M7 16h.01M17 16h.01" />
+                        </svg>
+                    </div>
+                    <div class="transport-badge">Bus 1</div>
+                </div>
+
+                <div class="transport-body">
+                    <h3 class="transport-title">Engagement Ceremony</h3>
+                    <div class="transport-date">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                            <path
+                                d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10z" />
+                        </svg>
+                        <span>February 19, 2026 at 11:00 AM</span>
+                    </div>
+
+                    <div class="transport-route">
+                        <div class="route-point start">
+                            <div class="route-dot"></div>
+                            <div class="route-info">
+                                <span class="route-label">Departure</span>
+                                <span class="route-location">Eriyodu</span>
+                            </div>
+                        </div>
+                        <div class="route-line"></div>
+                        <div class="route-stops">
+                            <span>Via: Odachathiram → Dharapuram → Palladam</span>
+                        </div>
+                        <div class="route-line"></div>
+                        <div class="route-point end">
+                            <div class="route-dot"></div>
+                            <div class="route-info">
+                                <span class="route-label">Arrival</span>
+                                <span class="route-location">Coimbatore</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="transport-contacts">
+                        <h4>For More Information:</h4>
+                        <div class="contact-list">
+                            <a href="tel:+919942677518" class="contact-item">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                                    <path
+                                        d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" />
+                                </svg>
+                                <span>Nagammal: +91 9942677518</span>
+                            </a>
+                            <a href="tel:+918110993440" class="contact-item">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                                    <path
+                                        d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" />
+                                </svg>
+                                <span>Jeeva: +91 8110993440</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bus 2 Card -->
+            <div class="transport-card" data-scroll="fade-up" data-scroll-delay="200">
+                <div class="transport-header">
+                    <div class="transport-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="6" width="18" height="14" rx="2" />
+                            <path d="M3 10h18M9 6v4M15 6v4M7 16h.01M17 16h.01" />
+                        </svg>
+                    </div>
+                    <div class="transport-badge">Bus 2</div>
+                </div>
+
+                <div class="transport-body">
+                    <h3 class="transport-title">Wedding Ceremony</h3>
+                    <div class="transport-date">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                            <path
+                                d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10z" />
+                        </svg>
+                        <span>February 20, 2026 (Early Morning)</span>
+                    </div>
+
+                    <div class="transport-route">
+                        <div class="route-point start">
+                            <div class="route-dot"></div>
+                            <div class="route-info">
+                                <span class="route-label">Pickup Points</span>
+                                <div class="pickup-times">
+                                    <span>⏰ 4:00 AM - Vadamadurai</span>
+                                    <span>⏰ 4:30 AM - Elapparpatti</span>
+                                    <span>⏰ 5:00 AM - The Bus is Departing</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="route-line"></div>
+                        <div class="route-stops">
+                            <span>Via: Odachathiram → Dharapuram → Palladam</span>
+                        </div>
+                        <div class="route-line"></div>
+                        <div class="route-point end">
+                            <div class="route-dot"></div>
+                            <div class="route-info">
+                                <span class="route-label">Arrival</span>
+                                <span class="route-location">Coimbatore</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="transport-contacts">
+                        <h4>For More Information:</h4>
+                        <div class="contact-list">
+                            <a href="tel:+919788936883" class="contact-item">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                                    <path
+                                        d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" />
+                                </svg>
+                                <span>Arumugam: +91 9788936883</span>
+                            </a>
+                            <a href="tel:+919942677518" class="contact-item">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                                    <path
+                                        d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" />
+                                </svg>
+                                <span>Nagammal: +91 9942677518</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="transport-note" data-scroll="fade-in">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" />
+            </svg>
+            <p>Please contact the respective coordinators to confirm your seat and get updates about the journey.</p>
+        </div>
+    </section>
+
+    <!-- WEDDING MENU SECTION -->
+    <section id="menu" class="menu-section">
+        <div class="menu-container">
+            <div class="section-header" data-scroll="fade-in">
+                <span class="section-label">Culinary Delights</span>
+                <h2 class="section-title">The Wedding Feast</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">A curated selection of traditional flavors for our celebration</p>
+            </div>
+
+            <!-- Menu Tabs -->
+            <div class="menu-tabs" data-scroll="fade-up">
+                <button class="menu-tab-btn active" onclick="switchMenu('dinner')">Engagement Dinner</button>
+                <button class="menu-tab-btn" onclick="switchMenu('breakfast')">Wedding Breakfast</button>
+                <button class="menu-tab-btn" onclick="switchMenu('lunch')">Grand Wedding Lunch</button>
+            </div>
+
+            <!-- Dinner Menu (Feb 19) -->
+            <div id="dinner-menu" class="menu-content active" data-scroll="fade-up">
+                <div class="menu-card">
+                    <div class="menu-card-header">
+                        <span class="meal-icon">🌙</span>
+                        <h3>Engagement Dinner</h3>
+                        <span class="menu-date">Thursday, February 19, 2026 • 7:00 PM</span>
+                    </div>
+
+                    <div class="menu-divider">
+                        <div class="line"></div>
+                        <div class="ornament">⬥</div>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="menu-items-grid">
+                        <div class="menu-item"><span class="item-name-en">Coffee</span><span
+                                class="item-name-ta">காபி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Poosani Alwa</span><span
+                                class="item-name-ta">பூசணி அல்வா</span></div>
+                        <div class="menu-item"><span class="item-name-en">Gobi 65</span><span class="item-name-ta">கோபி
+                                65</span></div>
+                        <div class="menu-item"><span class="item-name-en">Onion Dosa</span><span
+                                class="item-name-ta">ஆனியன் தோசை</span></div>
+                        <div class="menu-item"><span class="item-name-en">Curd Semiya</span><span
+                                class="item-name-ta">தயிர் சேமியா</span></div>
+                        <div class="menu-item"><span class="item-name-en">Tiffin Sambar</span><span
+                                class="item-name-ta">டிபன் சாம்பார்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Tomato Chutney</span><span
+                                class="item-name-ta">தக்காளி சட்னி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Coriander Chutney</span><span
+                                class="item-name-ta">கொத்தமல்லி சட்னி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Chapathi</span><span
+                                class="item-name-ta">சப்பாத்தி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Veg Stew</span><span class="item-name-ta">வெஜ்
+                                கிரேவி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Jeera Rice</span><span
+                                class="item-name-ta">ஜீரா ரைஸ்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Pickle</span><span
+                                class="item-name-ta">ஊறுகாய்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Ice Cream</span><span
+                                class="item-name-ta">ஐஸ்கிரீம்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Sweet Paan</span><span
+                                class="item-name-ta">இனிப்பு பீடா</span></div>
+                        <div class="menu-item"><span class="item-name-en">Popcorn</span><span
+                                class="item-name-ta">பாப்கார்ன்</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Breakfast Menu (Feb 20) -->
+            <div id="breakfast-menu" class="menu-content" data-scroll="fade-up">
+                <div class="menu-card">
+                    <div class="menu-card-header">
+                        <span class="meal-icon">☀️</span>
+                        <h3>Wedding Breakfast</h3>
+                        <span class="menu-date">Friday, February 20, 2026 • Early Morning</span>
+                    </div>
+
+                    <div class="menu-divider">
+                        <div class="line"></div>
+                        <div class="ornament">⬥</div>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="menu-items-grid">
+                        <div class="menu-item"><span class="item-name-en">Coffee</span><span
+                                class="item-name-ta">காபி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Pineapple Kesari</span><span
+                                class="item-name-ta">அன்னாசி கேசரி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Medu Vadai</span><span
+                                class="item-name-ta">மெது வடை</span></div>
+                        <div class="menu-item"><span class="item-name-en">Idly</span><span
+                                class="item-name-ta">இட்லி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Pongal</span><span
+                                class="item-name-ta">பொங்கல்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Lemon Sevai</span><span
+                                class="item-name-ta">லெமன் சேவை</span></div>
+                        <div class="menu-item"><span class="item-name-en">Tiffin Sambar</span><span
+                                class="item-name-ta">டிபன் சாம்பார்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Coconut Chutney</span><span
+                                class="item-name-ta">தேங்காய் சட்னி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Kaara Chutney</span><span
+                                class="item-name-ta">கார சட்னி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Poori</span><span
+                                class="item-name-ta">பூரி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Poori Masala</span><span
+                                class="item-name-ta">பூரி மசாலா</span></div>
+                        <div class="menu-item"><span class="item-name-en">Veg Briyani</span><span
+                                class="item-name-ta">வெஜ் பிரியாணி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Thayir Pachadi</span><span
+                                class="item-name-ta">தயிர் பச்சடி</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lunch Menu (Feb 20) -->
+            <div id="lunch-menu" class="menu-content" data-scroll="fade-up">
+                <div class="menu-card">
+                    <div class="menu-card-header">
+                        <span class="meal-icon">🍃</span>
+                        <h3>Grand Wedding Lunch</h3>
+                        <span class="menu-date">Friday, February 20, 2026 • After Ceremony</span>
+                    </div>
+
+                    <div class="menu-divider">
+                        <div class="line"></div>
+                        <div class="ornament">⬥</div>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="menu-items-grid">
+                        <div class="menu-item"><span class="item-name-en">Appalam</span><span
+                                class="item-name-ta">அப்பளம்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Paruppu Vadai</span><span
+                                class="item-name-ta">பருப்பு வடை</span></div>
+                        <div class="menu-item"><span class="item-name-en">Kerala Adai Payasam</span><span
+                                class="item-name-ta">கேரளா அடை பாயசம்</span></div>
+                        <div class="menu-item"><span class="item-name-en">White Rice</span><span
+                                class="item-name-ta">வெள்ளை சாதம்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Drumstick Small Onion Sambar</span><span
+                                class="item-name-ta">முருங்கைக்காய் சின்ன வெங்காய சாம்பார்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Tomato Rasam</span><span
+                                class="item-name-ta">தக்காளி ரசம்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Curd</span><span
+                                class="item-name-ta">தயிர்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Ennai Kathirakai Puli Kolambu</span><span
+                                class="item-name-ta">எண்ணெய் கத்திரிக்காய் புளிக்குழம்பு</span></div>
+                        <div class="menu-item"><span class="item-name-en">Pickle</span><span
+                                class="item-name-ta">ஊறுகாய்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Kose Poriyal</span><span
+                                class="item-name-ta">கோஸ் பொரியல்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Malabar Aviyal</span><span
+                                class="item-name-ta">மலபார் அவியல்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Potato Kaara Kari</span><span
+                                class="item-name-ta">உருளைக்கிழங்கு கார கரி</span></div>
+                        <div class="menu-item"><span class="item-name-en">Ice Cream</span><span
+                                class="item-name-ta">ஐஸ்கிரீம்</span></div>
+                        <div class="menu-item"><span class="item-name-en">Sweet Paan</span><span
+                                class="item-name-ta">இனிப்பு பீடா</span></div>
+                        <div class="menu-item"><span class="item-name-en">Popcorn</span><span
+                                class="item-name-ta">பாப்கார்ன்</span></div>
+                    </div>
+
+                    <div class="menu-footer-note">
+                        Authentic Banana Leaf Service • பாரம்பரிய வாழை இலை விருந்து
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="gallery-modern">
+        <div class="section-header" data-scroll="fade-in">
+            <span class="section-label">Memories</span>
+            <h2 class="section-title">Our Moments</h2>
+            <div class="title-underline"></div>
+        </div>
+
+        <div class="gallery-grid-modern">
+            <div class="gallery-item-modern" data-scroll="zoom-in">
+                <img src="gallery-1.jpg" alt="Jeeva - Professional Portrait" class="gallery-image">
+            </div>
+            <div class="gallery-item-modern tall" data-scroll="zoom-in">
+                <img src="gallery-2.jpg" alt="Jeeva - Formal Portrait" class="gallery-image">
+            </div>
+            <div class="gallery-item-modern" data-scroll="zoom-in">
+                <img src="gallery-3.jpg" alt="Jeeva - Studio Portrait" class="gallery-image">
+            </div>
+            <div class="gallery-item-modern wide" data-scroll="zoom-in">
+                <img src="gallery-4.jpg" alt="Jeeva - Wedding Attire" class="gallery-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP SECTION -->
+    <section id="rsvp" class="rsvp-modern">
+        <div class="section-header" data-scroll="fade-in">
+            <span class="section-label">Please Confirm</span>
+            <h2 class="section-title">Will You Join Us?</h2>
+            <div class="title-underline"></div>
+        </div>
+
+        <form class="rsvp-form-modern" id="rsvpFormModern" data-scroll="slide-up">
+            <div class="form-row-modern">
+                <div class="form-group-modern">
+                    <label>Your Name *</label>
+                    <input type="text" name="name" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group-modern">
+                    <label>Email *</label>
+                    <input type="email" name="email" required placeholder="your@email.com">
+                </div>
+            </div>
+
+            <div class="form-row-modern">
+                <div class="form-group-modern">
+                    <label>Phone Number</label>
+                    <input type="tel" name="phone" placeholder="+91 99426 77518">
+                </div>
+                <div class="form-group-modern">
+                    <label>Number of Guests</label>
+                    <input type="number" name="guests" min="1" max="10" value="1">
+                </div>
+            </div>
+            <div class="form-group-modern">
+                <label>Which Events?</label>
+                <div class="checkbox-grid-modern">
+                    <label class="checkbox-label-modern">
+                        <input type="checkbox" name="events" value="mehendi">
+                        <span class="checkbox-text">Engagement</span>
+                    </label>
+                    <label class="checkbox-label-modern">
+                        <input type="checkbox" name="events" value="wedding">
+                        <span class="checkbox-text">Wedding</span>
+                    </label>
+                    <label class="checkbox-label-modern">
+                        <input type="checkbox" name="events" value="reception">
+                        <span class="checkbox-text">Reception</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group-modern">
+                <label>Meal Preference</label>
+                <select name="meal">
+                    <option value="veg">Vegetarian</option>
+                </select>
+            </div>
+
+            <div class="form-group-modern">
+                <label>Special Message</label>
+                <textarea name="message" rows="4"
+                    placeholder="Let us know if you have any special requirements..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn-modern">
+                <span class="btn-text">Send RSVP</span>
+                <span class="btn-arrow">→</span>
+            </button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-modern">
+        <div class="footer-content-modern">
+            <div class="footer-logo">
+                <span class="footer-initials">J & M</span>
+            </div>
+            <p class="footer-hashtag">#JeevaWedsMalathi2026</p>
+            <p class="footer-text">Can't wait to celebrate with you!</p>
+            <div class="footer-social">
+                <a href="https://www.instagram.com/ajeeva807?igsh=MWo0bHd5MzFpYWQxZA==" class="social-link-modern"
+                    target="_blank">Instagram</a>
+                <span class="social-dot">•</span>
+                <a href="https://www.facebook.com/share/16v6xRHhu6/" class="social-link-modern"
+                    target="_blank">Facebook</a>
+                <span class="social-dot">•</span>
+                <a href="https://wa.me/918110993440" class="social-link-modern" target="_blank">WhatsApp</a>
+            </div>
+            <p class="footer-copyright">© 2026 Jeeva & Malathi | Made with ❤️</p>
+        </div>
+    </footer>
+
+    <!-- Modern JavaScript -->
+    <script src="script-modern.js"></script>
+</body>
+
+</html>
